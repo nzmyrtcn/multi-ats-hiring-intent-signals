@@ -1,0 +1,268 @@
+[
+  {
+    "record_pk": "greenhouse:stripe:8332467",
+    "provider": "greenhouse",
+    "company_slug": "stripe",
+    "title": "Account Executive, AI Sales",
+    "salary_min_usd": null,
+    "salary_max_usd": null,
+    "tech_stack": [],
+    "hiring_intent_score": 40
+  },
+  {
+    "record_pk": "greenhouse:stripe:8138044",
+    "provider": "greenhouse",
+    "company_slug": "stripe",
+    "title": "Account Executive, AI Sales",
+    "salary_min_usd": null,
+    "salary_max_usd": null,
+    "tech_stack": [],
+    "hiring_intent_score": 40
+  },
+  {
+    "record_pk": "greenhouse:stripe:8274927",
+    "provider": "greenhouse",
+    "company_slug": "stripe",
+    "title": "Account Executive, Amer Platform (Growth Velocity)",
+    "salary_min_usd": null,
+    "salary_max_usd": null,
+    "tech_stack": [],
+    "hiring_intent_score": 40
+  },
+  {
+    "record_pk": "greenhouse:stripe:8215824",
+    "provider": "greenhouse",
+    "company_slug": "stripe",
+    "title": "Account Executive - Bridge",
+    "salary_min_usd": null,
+    "salary_max_usd": null,
+    "tech_stack": [],
+    "hiring_intent_score": 40
+  },
+  {
+    "record_pk": "greenhouse:stripe:8077887",
+    "provider": "greenhouse",
+    "company_slug": "stripe",
+    "title": "Account Executive, Bridge",
+    "salary_min_usd": null,
+    "salary_max_usd": null,
+    "tech_stack": [],
+    "hiring_intent_score": 40
+  },
+  {
+    "record_pk": "greenhouse:anthropic:4461450008",
+    "provider": "greenhouse",
+    "company_slug": "anthropic",
+    "title": "Account Executive, AI Native",
+    "salary_min_usd": null,
+    "salary_max_usd": null,
+    "tech_stack": [],
+    "hiring_intent_score": 40
+  },
+  {
+    "record_pk": "greenhouse:anthropic:5499991008",
+    "provider": "greenhouse",
+    "company_slug": "anthropic",
+    "title": "Account Executive, Beneficial Deployments",
+    "salary_min_usd": null,
+    "salary_max_usd": null,
+    "tech_stack": [],
+    "hiring_intent_score": 40
+  },
+  {
+    "record_pk": "greenhouse:anthropic:5505190008",
+    "provider": "greenhouse",
+    "company_slug": "anthropic",
+    "title": "Account Executive, Beneficial Deployments - India",
+    "salary_min_usd": null,
+    "salary_max_usd": null,
+    "tech_stack": [],
+    "hiring_intent_score": 40
+  },
+  {
+    "record_pk": "lever:palantir:6ed76ce8-4156-4b60-b120-403538bd66cd",
+    "provider": "lever",
+    "company_slug": "palantir",
+    "title": "Administrative Business Partner",
+    "salary_min_usd": null,
+    "salary_max_usd": null,
+    "tech_stack": [],
+    "hiring_intent_score": 40
+  },
+  {
+    "record_pk": "lever:palantir:ac978161-6f46-4f6b-ad9e-a258e642751c",
+    "provider": "lever",
+    "company_slug": "palantir",
+    "title": "Administrative Business Partner",
+    "salary_min_usd": null,
+    "salary_max_usd": null,
+    "tech_stack": [],
+    "hiring_intent_score": 40
+  },
+  {
+    "record_pk": "lever:palantir:e8576397-de3b-41dd-8c34-34cad0e2ad4f",
+    "provider": "lever",
+    "company_slug": "palantir",
+    "title": "Administrative Business Partner - UK Government",
+    "salary_min_usd": null,
+    "salary_max_usd": null,
+    "tech_stack": [],
+    "hiring_intent_score": 40
+  },
+  {
+    "record_pk": "lever:palantir:10dfc8bc-99ad-4ca2-ab76-853cb90a92c2",
+    "provider": "lever",
+    "company_slug": "palantir",
+    "title": "Backend Software Engineer - Application Development",
+    "salary_min_usd": null,
+    "salary_max_usd": null,
+    "tech_stack": [
+      "java",
+      "rust",
+      "python",
+      "kafka",
+      "elasticsearch",
+      "spark",
+      "docker",
+      "kubernetes",
+      "c++"
+    ],
+    "hiring_intent_score": 50
+  },
+  {
+    "record_pk": "ashby:linear:d3bc1ced-3ce4-4086-a050-555055dbb1ff",
+    "provider": "ashby",
+    "company_slug": "linear",
+    "title": "Senior / Staff Fullstack Engineer",
+    "salary_min_usd": null,
+    "salary_max_usd": null,
+    "tech_stack": [
+      "typescript",
+      "javascript",
+      "react",
+      "graphql",
+      "node.js",
+      "postgresql",
+      "temporal",
+      "redis",
+      "gcp",
+      "kubernetes"
+    ],
+    "hiring_intent_score": 70
+  },
+  {
+    "record_pk": "ashby:linear:cd5ae036-0223-427a-b038-ba16ef9dcb32",
+    "provider": "ashby",
+    "company_slug": "linear",
+    "title": "Senior / Staff Fullstack Engineer",
+    "salary_min_usd": null,
+    "salary_max_usd": null,
+    "tech_stack": [
+      "typescript",
+      "graphql",
+      "react",
+      "node.js",
+      "postgresql",
+      "temporal",
+      "redis",
+      "gcp",
+      "kubernetes"
+    ],
+    "hiring_intent_score": 70
+  },
+  {
+    "record_pk": "ashby:linear:069c4628-88d7-4e4d-b393-c996fc7f3076",
+    "provider": "ashby",
+    "company_slug": "linear",
+    "title": "Senior / Staff Product Engineer",
+    "salary_min_usd": null,
+    "salary_max_usd": null,
+    "tech_stack": [
+      "typescript",
+      "react",
+      "node.js",
+      "graphql",
+      "postgresql",
+      "temporal",
+      "redis",
+      "gcp",
+      "kubernetes"
+    ],
+    "hiring_intent_score": 70
+  },
+  {
+    "record_pk": "ashby:linear:12f8f208-0b9c-4569-bb3d-41c8a197029e",
+    "provider": "ashby",
+    "company_slug": "linear",
+    "title": "Senior / Staff Product Engineer",
+    "salary_min_usd": 240000,
+    "salary_max_usd": 320000,
+    "tech_stack": [
+      "typescript",
+      "react",
+      "node.js",
+      "graphql",
+      "postgresql",
+      "temporal",
+      "redis",
+      "gcp",
+      "kubernetes"
+    ],
+    "hiring_intent_score": 85
+  },
+  {
+    "record_pk": "ashby:openai:8fb1615c-34bf-47c4-a1d1-b7b2f836bbd3",
+    "provider": "ashby",
+    "company_slug": "openai",
+    "title": "Technical Program Manager, Compute Infrastructure",
+    "salary_min_usd": null,
+    "salary_max_usd": null,
+    "tech_stack": [
+      "kubernetes",
+      "aws",
+      "gcp",
+      "azure"
+    ],
+    "hiring_intent_score": 63
+  },
+  {
+    "record_pk": "ashby:openai:240d459b-696d-43eb-8497-fab3e56ecd9b",
+    "provider": "ashby",
+    "company_slug": "openai",
+    "title": "Research Engineer",
+    "salary_min_usd": null,
+    "salary_max_usd": null,
+    "tech_stack": [],
+    "hiring_intent_score": 40
+  },
+  {
+    "record_pk": "ashby:openai:2560ed50-5535-42b8-b069-9ebc28ce7493",
+    "provider": "ashby",
+    "company_slug": "openai",
+    "title": "Researcher, Safety Training",
+    "salary_min_usd": null,
+    "salary_max_usd": null,
+    "tech_stack": [],
+    "hiring_intent_score": 40
+  },
+  {
+    "record_pk": "smartrecruiters:BoschGroup:744000167943319",
+    "provider": "smartrecruiters",
+    "company_slug": "BoschGroup",
+    "title": "Technical Project Lead",
+    "salary_min_usd": null,
+    "salary_max_usd": null,
+    "tech_stack": [],
+    "hiring_intent_score": 55
+  },
+  {
+    "record_pk": "smartrecruiters:BoschGroup:744000167942734",
+    "provider": "smartrecruiters",
+    "company_slug": "BoschGroup",
+    "title": "Principal Facilities Electrical Engineer (High Voltage)",
+    "salary_min_usd": null,
+    "salary_max_usd": null,
+    "tech_stack": [],
+    "hiring_intent_score": 55
+  }
+]

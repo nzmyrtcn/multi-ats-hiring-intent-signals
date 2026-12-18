@@ -1,0 +1,16 @@
+{
+  "mcpServers": {
+    "apify-multi-ats-hiring": {
+      "command": "npx",
+      "args": [
+        "-y",
+        "@apify/actors-mcp-server",
+        "--actors",
+        "nazim_data_ops/multi-ats-hiring-intent-actor"
+      ],
+      "env": {
+        "APIFY_TOKEN": "YOUR_APIFY_TOKEN"
+      }
+    }
+  }
+}

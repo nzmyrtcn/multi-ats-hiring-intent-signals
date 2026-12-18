@@ -1,0 +1,22 @@
+﻿record_pk,provider,company_slug,title,salary_min_usd,salary_max_usd,tech_stack,hiring_intent_score
+greenhouse:stripe:8332467,greenhouse,stripe,"Account Executive, AI Sales",,,,40
+greenhouse:stripe:8138044,greenhouse,stripe,"Account Executive, AI Sales",,,,40
+greenhouse:stripe:8274927,greenhouse,stripe,"Account Executive, Amer Platform (Growth Velocity)",,,,40
+greenhouse:stripe:8215824,greenhouse,stripe,Account Executive - Bridge,,,,40
+greenhouse:stripe:8077887,greenhouse,stripe,"Account Executive, Bridge",,,,40
+greenhouse:anthropic:4461450008,greenhouse,anthropic,"Account Executive, AI Native",,,,40
+greenhouse:anthropic:5499991008,greenhouse,anthropic,"Account Executive, Beneficial Deployments",,,,40
+greenhouse:anthropic:5505190008,greenhouse,anthropic,"Account Executive, Beneficial Deployments - India",,,,40
+lever:palantir:6ed76ce8-4156-4b60-b120-403538bd66cd,lever,palantir,Administrative Business Partner,,,,40
+lever:palantir:ac978161-6f46-4f6b-ad9e-a258e642751c,lever,palantir,Administrative Business Partner,,,,40
+lever:palantir:e8576397-de3b-41dd-8c34-34cad0e2ad4f,lever,palantir,Administrative Business Partner - UK Government,,,,40
+lever:palantir:10dfc8bc-99ad-4ca2-ab76-853cb90a92c2,lever,palantir,Backend Software Engineer - Application Development,,,"java, rust, python, kafka, elasticsearch, spark, docker, kubernetes, c++",50
+ashby:linear:d3bc1ced-3ce4-4086-a050-555055dbb1ff,ashby,linear,Senior / Staff Fullstack Engineer,,,"typescript, javascript, react, graphql, node.js, postgresql, temporal, redis, gcp, kubernetes",70
+ashby:linear:cd5ae036-0223-427a-b038-ba16ef9dcb32,ashby,linear,Senior / Staff Fullstack Engineer,,,"typescript, graphql, react, node.js, postgresql, temporal, redis, gcp, kubernetes",70
+ashby:linear:069c4628-88d7-4e4d-b393-c996fc7f3076,ashby,linear,Senior / Staff Product Engineer,,,"typescript, react, node.js, graphql, postgresql, temporal, redis, gcp, kubernetes",70
+ashby:linear:12f8f208-0b9c-4569-bb3d-41c8a197029e,ashby,linear,Senior / Staff Product Engineer,240000,320000,"typescript, react, node.js, graphql, postgresql, temporal, redis, gcp, kubernetes",85
+ashby:openai:8fb1615c-34bf-47c4-a1d1-b7b2f836bbd3,ashby,openai,"Technical Program Manager, Compute Infrastructure",,,"kubernetes, aws, gcp, azure",63
+ashby:openai:240d459b-696d-43eb-8497-fab3e56ecd9b,ashby,openai,Research Engineer,,,,40
+ashby:openai:2560ed50-5535-42b8-b069-9ebc28ce7493,ashby,openai,"Researcher, Safety Training",,,,40
+smartrecruiters:BoschGroup:744000167943319,smartrecruiters,BoschGroup,Technical Project Lead,,,,55
+smartrecruiters:BoschGroup:744000167942734,smartrecruiters,BoschGroup,Principal Facilities Electrical Engineer (High Voltage),,,,55

@@ -1,0 +1,68 @@
+{
+  "title": "Multi-ATS Hiring Intent Actor",
+  "type": "object",
+  "schemaVersion": 1,
+  "description": "Fetch live hiring signals from public Greenhouse, Lever, Ashby, and SmartRecruiters endpoints at $0.00 proxy cost.",
+  "properties": {
+    "providers": {
+      "title": "ATS Providers",
+      "type": "array",
+      "description": "Public ATS endpoints to query (Greenhouse, Lever, Ashby, SmartRecruiters).",
+      "editor": "json",
+      "prefill": [
+        "greenhouse",
+        "lever",
+        "ashby",
+        "smartrecruiters"
+      ],
+      "default": [
+        "greenhouse",
+        "lever",
+        "ashby",
+        "smartrecruiters"
+      ]
+    },
+    "companySlugs": {
+      "title": "Company Slugs",
+      "type": "array",
+      "description": "Strict allowlisted company slugs matching ^[a-zA-Z0-9_-]{1,64}$ (prefill <= 5 records).",
+      "editor": "stringList",
+      "prefill": [
+        "stripe",
+        "palantir",
+        "linear",
+        "BoschGroup"
+      ],
+      "default": [
+        "stripe",
+        "palantir",
+        "linear",
+        "BoschGroup"
+      ]
+    },
+    "maxRecordsPerCompany": {
+      "title": "Max records per company",
+      "type": "integer",
+      "description": "Maximum job records per company slug. Default 1 (4 prefill companies x 1 = 4 records <= 5 for fast no-key Apify prefill runs).",
+      "prefill": 1,
+      "default": 1,
+      "minimum": 1,
+      "maximum": 1000
+    },
+    "timeoutSec": {
+      "title": "HTTP Timeout (seconds)",
+      "type": "integer",
+      "description": "Per-request HTTP timeout in seconds.",
+      "default": 15,
+      "minimum": 1,
+      "maximum": 60
+    },
+    "useProxy": {
+      "title": "Use Proxy (locked false for $0.00 cost)",
+      "type": "boolean",
+      "description": "Public ATS JSON endpoints require no proxies ($0.00 USD proxy cost).",
+      "default": false
+    }
+  },
+  "required": []
+}

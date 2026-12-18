@@ -1,0 +1,85 @@
+{
+  "actorSpecification": 1,
+  "fields": {
+    "$schema": "http://json-schema.org/draft-07/schema#",
+    "type": "object",
+    "properties": {
+      "record_pk": {
+        "type": "string",
+        "title": "Record Primary Key",
+        "description": "Unique provider:slug:job_id key."
+      },
+      "provider": {
+        "type": "string",
+        "title": "ATS Provider",
+        "description": "greenhouse, lever, ashby, or smartrecruiters."
+      },
+      "company_slug": {
+        "type": "string",
+        "title": "Company Slug",
+        "description": "Normalized ATS board slug."
+      },
+      "title": {
+        "type": "string",
+        "title": "Job Title",
+        "description": "Live job posting title."
+      },
+      "salary_min_usd": {
+        "type": [
+          "number",
+          "null"
+        ],
+        "title": "Min Salary (USD)",
+        "description": "Parsed minimum annual USD salary if disclosed."
+      },
+      "salary_max_usd": {
+        "type": [
+          "number",
+          "null"
+        ],
+        "title": "Max Salary (USD)",
+        "description": "Parsed maximum annual USD salary if disclosed."
+      },
+      "tech_stack": {
+        "type": "array",
+        "items": {
+          "type": "string"
+        },
+        "title": "Tech Stack",
+        "description": "Detected technologies and frameworks."
+      },
+      "hiring_intent_score": {
+        "type": "integer",
+        "title": "Hiring Intent Score",
+        "description": "Computed 0-100 hiring intent score."
+      }
+    },
+    "required": [
+      "record_pk",
+      "provider",
+      "company_slug",
+      "title",
+      "hiring_intent_score"
+    ]
+  },
+  "views": {
+    "hiring_signals": {
+      "title": "Extracted ATS Hiring Signals",
+      "transformation": {
+        "fields": [
+          "record_pk",
+          "provider",
+          "company_slug",
+          "title",
+          "salary_min_usd",
+          "salary_max_usd",
+          "tech_stack",
+          "hiring_intent_score"
+        ]
+      },
+      "display": {
+        "component": "table"
+      }
+    }
+  }
+}
